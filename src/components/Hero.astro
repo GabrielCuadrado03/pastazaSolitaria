@@ -7,9 +7,19 @@ import { campaign } from '../data/campaign';
       <p class="eyebrow">Pastaza Solidaria · Ecuador</p>
       <h1>Unidos por <em>la Esperanza.</em></h1>
       <p class="hero-tagline">{campaign.subtitle}</p>
-      <p class="hero-description">Una mañana cambió la vida de varias familias. Hoy podemos unirnos para acompañar a nuestros niños y apoyar su recuperación.</p>
+      <div class="hero-description">
+        <p>La mañana del 26 de noviembre de 2026, un trágico accidente en el sector Santa Rosa, en la vía Puyo–Shell, cambió para siempre la vida de varias familias de Pastaza.</p>
+        <p>Según los reportes preliminares de Tránsito, una volqueta habría invadido el carril contrario y chocado lateralmente contra la buseta que trasladaba a estudiantes de la Unidad Educativa Esperanza Eterna, provocando su volcamiento.</p>
+        <p>El accidente dejó <strong>{campaign.injured} personas heridas y {campaign.deceased} niño fallecido.</strong> Entre los afectados se encuentran menores con lesiones graves; algunos fueron reportados en estado crítico tras el siniestro.</p>
+        <p><strong>Hoy, más que nunca, nuestros niños y sus familias necesitan nuestra solidaridad para afrontar sus tratamientos y su recuperación.</strong> Juntos podemos brindarles esperanza.</p>
+      </div>
       <div class="actions"><a class="button" href="#ninos">♡ Quiero ayudar</a><a class="button button-ghost" href="#historia">Conoce lo sucedido</a></div>
     </div>
     <div class="hero-art hero-photo"><img src="/images/portada.webp" alt="Ilustración conmemorativa de un niño con alas frente a las montañas y una aurora" fetchpriority="high" decoding="async" /></div>
   </div>
 </section>
+
+<style>
+.hero-description p + p { margin-top: .85rem; }
+.hero-description strong { color: #fff; }
+</style>

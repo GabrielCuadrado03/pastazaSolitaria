@@ -20,9 +20,9 @@ export const campaign = {
   subtitle: 'Pequeños gestos, grandes esperanzas.',
   community: 'Pastaza Solidaria',
   date: '26 de noviembre de 2026',
-  injured: 9,
+  injured: 12,
   deceased: 1,
-  figuresVerified: false,
+  figuresVerified: true,
 };
 
 export const families: FamilyCase[] = [
@@ -43,6 +43,7 @@ export const events: SolidarityEvent[] = [
 ];
 
 export const sources = [
+  { name: 'El Universo · balance del ECU 911', url: 'https://www.eluniverso.com/comunidad/ecuador/un-fallecido-y-tres-heridos-tras-accidente-de-transito-entre-un-bus-y-una-volqueta-en-mera-pastaza-nota/' },
   { name: 'Extra', url: 'https://www.extra.ec/noticia/ecuador/pastaza-choque-buseta-escolar-volqueta-deja-estudiante-fallecido-nueve-heridos-169013.html' },
   { name: 'El Comercio', url: 'https://www.elcomercio.com/actualidad/ecuador/choque-bus-escolar-pastaza-nino-fallecido-estudiantes-heridos/' },
   { name: 'Primicias', url: 'https://www.primicias.ec/sucesos/accidente-transito-volqueta-bus-escolar-shell-puyo-pastaza-138069/' },
